@@ -1,27 +1,67 @@
-#container {
-  text-align: center;
-
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
+ion-card {
+  margin-bottom: 20px;
 }
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
+ion-input, ion-select {
+  margin-bottom: 16px;
 }
 
-#container p {
-  font-size: 16px;
-  line-height: 22px;
-
-  color: #8c8c8c;
-
-  margin: 0;
+.item-editing {
+  --background: rgba(255, 193, 7, 0.1);
+  border-left: 4px solid var(--ion-color-warning);
 }
 
-#container a {
-  text-decoration: none;
+ion-badge {
+  font-size: 10px;
+  padding: 4px 8px;
+}
+
+ion-spinner {
+  transform: scale(1.5);
+}
+
+// ✅ Search Bar Styling
+.search-container {
+  padding: 10px 16px 0;
+  background: var(--ion-color-light);
+}
+
+ion-searchbar {
+  --background: white;
+  --border-radius: 12px;
+  --box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+// ✅ Radio Group Styling
+ion-radio-group {
+  ion-item {
+    --padding-start: 0;
+    margin-bottom: 8px;
+  }
+}
+
+// ✅ Sliding Item Animation
+ion-item-sliding {
+  margin-bottom: 2px;
+}
+
+ion-item-options {
+  border: none;
+}
+
+ion-item-option {
+  font-weight: bold;
+
+  ion-icon {
+    font-size: 24px;
+  }
+}
+
+// ✅ Label dengan Icon
+ion-label[position="stacked"] {
+  font-weight: 500;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
